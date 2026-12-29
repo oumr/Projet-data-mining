@@ -1,0 +1,6 @@
+# Fichiers temporaires de Jupyter et Python
+.ipynb_checkpoints/
+__pycache__/
+
+# Fichiers temporaires de Word (créés quand un document est ouvert)
+~$*.docx
